@@ -1,0 +1,62 @@
+body , html{
+    margin: 0;
+}
+.navbar{
+    background-color: #517014;
+    padding: 1px;
+}
+.item{
+    color: #fcebd2;
+}
+.item:hover{
+    color: #f9d6a2;
+}
+.logo{
+    color: rgb(251, 242, 196);
+    font-weight: bold;
+    border-bottom: 5px solid rgb(166, 250, 166);
+    border-radius: 5px;
+}
+.cart{
+    background-color: rgb(249, 239, 190);
+}
+.cart:hover{
+    background-color: rgb(248, 248, 229);
+}
+.display{
+    position: relative;
+    top: 20px;
+    width: 2000px;
+    height: 550px;
+    z-index: 1;
+}
+.display2{
+    z-index: 2;
+    position: relative;
+  text-align: center;
+  top: -380px;
+  color: rgb(248, 241, 211);
+  font-size: 40px;
+  background-color:rgb(64, 125, 64);
+  margin-left: 200px;
+  margin-right: 200px;
+}
+.display3{
+    z-index: 2;
+    position: relative;
+    top: -340px;
+    color: rgb(56, 108, 56);
+    font-weight: 700;
+    background-color: rgb(248, 240, 212);
+    text-align: center;
+}
+.site{
+    transition: all 3s;
+}
+.site:hover{
+    transform: scale(1.1);
+}
+.foot{
+    background-color: #517014;
+  
+}
